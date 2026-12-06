@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/AllenYu2026/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/AllenYu2026/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
+[Bounty page](https://make.fun/bounty/news-image-20261205)
+
 # make.fun 免费悬赏参赛作品 — Sum up 5 December's world news in one image
 
 - 悬赏链接：https://make.fun/bounty/news-image-20261205
